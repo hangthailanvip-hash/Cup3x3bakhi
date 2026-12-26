@@ -1,0 +1,9 @@
+name: Cup3x3
+version: 1.0
+main: Cup3x3
+api-version: '1.21'
+commands:
+  givecup3x3_3ngay:
+    description: Nhan cup 3x3 han 3 ngay
+  givecup3x3_vv:
+    description: Nhan cup 3x3 vinh vien
